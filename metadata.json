@@ -1,0 +1,9 @@
+{
+  "name": "Copy of NexusMarket - AI Super-Market",
+  "description": "A cutting-edge Amazon-like marketplace with integrated Veo video generation, Maps grounding, image creation, and real-time voice commerce.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
